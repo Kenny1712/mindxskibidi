@@ -1,0 +1,50 @@
+.film-detail {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  background: #1c1c1c;
+  color: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+  max-width: 900px;
+  margin: 30px auto;
+  font-family: 'Poppins', sans-serif;
+}
+
+.film-detail .poster {
+  flex: 0 0 280px;
+  text-align: center;
+}
+.film-detail .poster img {
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+}
+
+.film-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.film-title {
+  margin-top: 0;
+  font-size: 28px;
+  color: #ffcc00;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.film-info p {
+  margin: 6px 0;
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+.film-info strong {
+  color: #ff7f50;
+}
+
